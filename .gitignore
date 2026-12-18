@@ -1,0 +1,16 @@
+# Python environments and generated files
+/env/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+.DS_Store

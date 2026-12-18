@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Saranya P. about Python, Django, and full stack development opportunities.">
+    <title>Contact Saranya P. | Portfolio</title>
+    <script>
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        document.documentElement.dataset.theme =
+            savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header class="site-sidebar">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo">Saranya P<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About me</a></li>
+                <li><a href="index.html#skills">My Skills</a></li>
+                <li><a href="index.html#projects">My Work</a></li>
+                <li><a href="index.html#experience">Experience</a></li>
+                <li><a href="index.html#education">Education</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button"
+                        aria-label="Switch to light theme" title="Switch to light theme">☀</button>
+                <a class="nav-contact" href="#contact-form">
+                    Contact <span aria-hidden="true">↗</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" type="button"
+                        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-content">
+        <main>
+            <section class="section contact-page" id="contact-form">
+                <div class="contact-heading">
+                    <p class="contact-eyebrow">Open to work</p>
+                    <h1>Let's build something <span class="title-accent">together</span></h1>
+                    <p>I'm currently looking for a Python Full Stack Developer role. If you have an opening, let's talk!</p>
+                </div>
+                <div class="contact-layout">
+                    <form id="contact-email-form" class="contact-form">
+                        <div class="form-row">
+                            <label><span>Your Name</span>
+                                <input type="text" name="name" placeholder="Your full name"
+                                       maxlength="100" autocomplete="name" required>
+                            </label>
+                            <label><span>Your Email</span>
+                                <input type="email" name="email" placeholder="Your company email"
+                                       autocomplete="email" required>
+                            </label>
+                        </div>
+                        <label><span>Subject</span>
+                            <input type="text" name="subject" placeholder="Job opportunity / Interview invitation"
+                                   maxlength="200" required>
+                        </label>
+                        <label><span>Your Message</span>
+                            <textarea name="message" placeholder="Tell me about the role and your company"
+                                      rows="7" required></textarea>
+                        </label>
+                        <button type="submit" class="contact-submit">
+                            Open Email Draft <span aria-hidden="true">↗</span>
+                        </button>
+                        <p class="contact-note" id="contact-note" aria-live="polite">
+                            This opens your email app with your message ready to send.
+                        </p>
+                    </form>
+
+                    <aside class="contact-info" aria-label="Contact information">
+                        <p class="availability-badge"><span aria-hidden="true"></span>Available for Hire</p>
+                        <div class="contact-intro">
+                            <h2>Hire Me</h2>
+                            <p>Available for full-time roles and internships. I usually reply within 24 hours.</p>
+                        </div>
+                        <a class="contact-info-item contact-email" href="mailto:saranyaprabakaran84@gmail.com">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                            <span><small>Email</small><strong>saranyaprabakaran84@gmail.com</strong></span>
+                        </a>
+                        <a class="contact-info-item" href="tel:+919361511804">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                            <span><small>Phone</small><strong>+91 93615 11804</strong></span>
+                        </a>
+                        <div class="contact-info-item">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                            <span><small>Location</small><strong>Tirupattur, Tamil Nadu, India</strong></span>
+                        </div>
+                        <div class="contact-socials">
+                            <a class="social-button" href="https://linkedin.com/in/saranya-p-5b31a037b"
+                               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                            <a class="social-button" href="https://github.com/Saranya-fullstack"
+                               target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="contact-actions">
+                            <a class="contact-action contact-action-primary"
+                               href="static/documents/Saranya-P-Resume.pdf" download>
+                                <i class="fa-solid fa-download" aria-hidden="true"></i>Download Resume
+                            </a>
+                            <a class="contact-action contact-action-secondary"
+                               href="https://linkedin.com/in/saranya-p-5b31a037b"
+                               target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>View LinkedIn
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© <span id="current-year"></span> Saranya P.</p>
+            <nav class="footer-socials" aria-label="Social links">
+                <a href="https://linkedin.com/in/saranya-p-5b31a037b" class="social-button"
+                   target="_blank" rel="noopener noreferrer" aria-label="Saranya on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="https://github.com/Saranya-fullstack" class="social-button"
+                   target="_blank" rel="noopener noreferrer" aria-label="Saranya on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            </nav>
+        </footer>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+</html>

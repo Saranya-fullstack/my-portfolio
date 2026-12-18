@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Saranya P., a Python full stack developer building web applications and data-driven solutions.">
+    <title>Saranya P. | Python Full Stack Developer</title>
+    <script>
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        document.documentElement.dataset.theme =
+            savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header class="site-sidebar">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo">Saranya P<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#skills">My Skills</a></li>
+                <li><a href="#projects">My Work</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button"
+                        aria-label="Switch to light theme" title="Switch to light theme">☀</button>
+                <a class="nav-contact" href="contact.html#contact-form">
+                    Contact <span aria-hidden="true">↗</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" type="button"
+                        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-content">
+        <main>
+            <section class="hero hero-centered" id="home">
+                <div class="hero-image">
+                    <img class="profile-photo" src="static/images/saranya-p.jpeg"
+                         alt="Saranya P., Python full stack developer">
+                </div>
+                <div class="hero-content">
+                    <p class="welcome">Hi, I'm Saranya <span class="wave" aria-hidden="true">👋</span></p>
+                    <h1>Python <span>Full Stack Developer</span></h1>
+                    <p>I build Django web applications with authentication, CRUD workflows and MySQL databases.</p>
+                    <div class="hero-buttons">
+                        <a href="contact.html" class="btn btn-primary">Contact Me <span aria-hidden="true">→</span></a>
+                        <a href="static/documents/Saranya-P-Resume.pdf" class="btn btn-secondary" download>
+                            My Resume <span aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials" aria-label="Professional profiles">
+                        <a class="social-button" href="mailto:saranyaprabakaran84@gmail.com"
+                           aria-label="Email Saranya" title="Email">✉</a>
+                        <a class="social-button" href="https://linkedin.com/in/saranya-p-5b31a037b"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="Saranya on LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a class="social-button" href="https://github.com/Saranya-fullstack"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="Saranya on GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="about">
+                <h2 class="section-title">About <span class="title-accent">Me</span></h2>
+                <div class="about-content">
+                    <h3>Full Stack Developer</h3>
+                    <p>I am a Computer Science and Engineering graduate from P.S.V. College of Engineering and Technology with hands-on internship experience in Python, Django, Java, Angular, and MySQL.</p>
+                    <p>I have built job portals, reusable Angular components, Django applications, data analysis systems, and CNN-based image classification projects. I enjoy turning practical ideas into responsive, user-friendly digital solutions.</p>
+                    <p class="about-status">Currently looking for a Python Full Stack Developer role.</p>
+                    <a href="contact.html" class="btn">Hire Me</a>
+                </div>
+            </section>
+
+            <section class="section skills-section" id="skills">
+                <h2 class="section-title">My <span class="title-accent">Development Arsenal</span></h2>
+                <p class="skills-intro">Technologies and tools I use to build responsive applications.</p>
+                <div class="skill-groups">
+                    <section class="skill-group" aria-labelledby="skill-group-programming">
+                        <h3 class="skill-group-title" id="skill-group-programming">Programming Languages</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-python-plain colored"></i></span><h4>Python</h4><p class="skill-description">Python programming for full stack web applications and data processing.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-java-plain colored"></i></span><h4>Java</h4><p class="skill-description">Core Java with object-oriented programming and exception handling.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-backend">
+                        <h3 class="skill-group-title" id="skill-group-backend">Backend &amp; Frameworks</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-django-plain colored skill-logo-light"></i></span><h4>Django</h4><p class="skill-description">Web applications with MVT architecture, models, views, templates, and CRUD.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-flask-original colored skill-logo-light"></i></span><h4>Flask</h4><p class="skill-description">Python web framework and REST API development.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-plug"></i></span><h4>Django REST Framework</h4><p class="skill-description">REST API development and backend integration.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span><h4>REST APIs</h4><p class="skill-description">API design and integration for web applications.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-frontend">
+                        <h3 class="skill-group-title" id="skill-group-frontend">Frontend</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-html5-plain colored"></i></span><h4>HTML5</h4><p class="skill-description">Semantic page structure and accessible responsive interfaces.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-css3-plain colored"></i></span><h4>CSS3</h4><p class="skill-description">Modern layouts, responsive design, and interface styling.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-javascript-plain colored"></i></span><h4>JavaScript</h4><p class="skill-description">Interactive web features and client-side application behavior.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-angular-plain colored"></i></span><h4>Angular</h4><p class="skill-description">Reusable components, routing, services, HttpClient, and forms.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-bootstrap-plain colored"></i></span><h4>Bootstrap</h4><p class="skill-description">Responsive interface components and layouts.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-database">
+                        <h3 class="skill-group-title" id="skill-group-database">Database</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-mysql-plain colored skill-logo-light"></i></span><h4>MySQL</h4><p class="skill-description">Relational database design and CRUD operations.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-sqlite-plain colored skill-logo-light"></i></span><h4>SQLite</h4><p class="skill-description">Lightweight relational database for Python applications.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-data-science">
+                        <h3 class="skill-group-title" id="skill-group-data-science">Data Science</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-numpy-plain colored"></i></span><h4>NumPy</h4><p class="skill-description">Numerical computing and data manipulation.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-pandas-plain colored skill-logo-light"></i></span><h4>Pandas</h4><p class="skill-description">Data analysis, cleaning, and processing.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-matplotlib-plain colored skill-logo-light"></i></span><h4>Matplotlib</h4><p class="skill-description">Data visualization and chart creation.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-seaborn-plain colored skill-logo-light"></i></span><h4>Seaborn</h4><p class="skill-description">Statistical data visualization.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-ai">
+                        <h3 class="skill-group-title" id="skill-group-ai">AI &amp; ML / Deep Learning</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-scikitlearn-plain colored"></i></span><h4>Scikit-learn</h4><p class="skill-description">Machine Learning algorithms and model development.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-tensorflow-original colored"></i></span><h4>TensorFlow</h4><p class="skill-description">Deep Learning model development and training.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-keras-plain colored"></i></span><h4>Keras</h4><p class="skill-description">High-level neural network model creation.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span><h4>ANN</h4><p class="skill-description">Artificial Neural Network design and applications.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></span><h4>CNN</h4><p class="skill-description">Convolutional Neural Networks for image classification.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-generative-ai">
+                        <h3 class="skill-group-title" id="skill-group-generative-ai">Generative AI</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span><h4>LLM</h4><p class="skill-description">Large language model concepts and interactions.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span><h4>Prompt Engineering</h4><p class="skill-description">Effective prompts and LLM interactions.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span><h4>RAG</h4><p class="skill-description">Retrieval-augmented generation concepts.</p></article>
+                        </div>
+                    </section>
+                    <section class="skill-group" aria-labelledby="skill-group-tools">
+                        <h3 class="skill-group-title" id="skill-group-tools">Tools</h3>
+                        <div class="skill-grid">
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-git-plain colored"></i></span><h4>Git</h4><p class="skill-description">Source control and project versioning.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-github-original colored skill-logo-light"></i></span><h4>GitHub</h4><p class="skill-description">Code hosting and project collaboration.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-vscode-plain colored"></i></span><h4>VS Code</h4><p class="skill-description">Primary development environment.</p></article>
+                            <article class="skill-card"><span class="skill-icon" aria-hidden="true"><i class="devicon-jupyter-plain colored"></i></span><h4>Jupyter Notebook</h4><p class="skill-description">Interactive data analysis and model development.</p></article>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <h2 class="section-title">My <span class="title-accent">Projects</span></h2>
+                <div class="card-container">
+                    <article class="project-card"><div class="project-content"><h3>Job Portal &amp; Recruitment Management System</h3><p>Built a job portal with separate candidate and recruiter workflows, role-based authentication, job posting, job applications, search and filtering.</p><p><strong>Technologies:</strong> Python, Django, MySQL, HTML5, CSS3, JavaScript</p><p class="project-result">Delivered candidate and recruiter workflows for job listings and applications.</p></div></article>
+                    <article class="project-card"><div class="project-content"><h3>Student Performance Prediction and Analysis System</h3><p>Performed exploratory data analysis, visualized student performance patterns, and applied Machine Learning algorithms to predict student outcomes.</p><p><strong>Technologies:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</p><p class="project-result">Turned student data into visual insights and outcome predictions.</p></div></article>
+                    <article class="project-card"><div class="project-content"><h3>Cat, Dog and Other Animal Image Classification</h3><p>Developed a CNN-based image classification model with preprocessing, training, validation, and image prediction.</p><p><strong>Technologies:</strong> Python, TensorFlow, Keras, CNN</p><p class="project-result">Built a CNN model to classify animal images.</p></div></article>
+                </div>
+            </section>
+
+            <section class="section" id="experience">
+                <h2 class="section-title">My <span class="title-accent">Experience</span></h2>
+                <article class="experience-card">
+                    <h3>Python Full Stack Developer Intern</h3>
+                    <h4>Vellore Digital Private Limited, Vellore</h4>
+                    <p>August 2026 - Present</p>
+                    <p>Developing Django web application modules with MVT architecture. Creating models, CRUD workflows, relational database integrations, responsive HTML/CSS/JavaScript pages, and learning Data Science, AI, Machine Learning, ANN, and CNN.</p>
+                </article>
+                <article class="experience-card">
+                    <h3>Java Full Stack Intern</h3>
+                    <h4>Zeptoware System Private Limited, Chennai</h4>
+                    <p>May 2026 - July 2026</p>
+                    <p>Developed responsive HTML, CSS, JavaScript, and Angular interfaces. Built reusable components, routing, services, HttpClient integrations, forms, CRUD operations, and MySQL database workflows.</p>
+                </article>
+            </section>
+
+            <section class="section" id="education">
+                <h2 class="section-title"><span class="title-accent">Education</span></h2>
+                <article class="education-card">
+                    <h3>B.E. Computer Science and Engineering</h3>
+                    <h4>P.S.V. College of Engineering and Technology, Krishnagiri</h4>
+                    <p>2022-2026</p><p>CGPA: 8.43/10</p>
+                </article>
+                <article class="education-card">
+                    <h3>Higher Secondary (12th)</h3>
+                    <h4>Government Hr. Sec. School, Kunichi</h4>
+                    <p>2021-2022</p><p>Percentage: 74%</p>
+                </article>
+                <article class="education-card">
+                    <h3>SSLC (10th)</h3>
+                    <h4>Government Hr. Sec. School, Kunichi</h4>
+                    <p>2019-2020</p><p>Percentage: 77%</p>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>© <span id="current-year"></span> Saranya P.</p>
+            <nav class="footer-socials" aria-label="Social links">
+                <a href="https://linkedin.com/in/saranya-p-5b31a037b" class="social-button"
+                   target="_blank" rel="noopener noreferrer" aria-label="Saranya on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="https://github.com/Saranya-fullstack" class="social-button"
+                   target="_blank" rel="noopener noreferrer" aria-label="Saranya on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            </nav>
+        </footer>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+</html>
